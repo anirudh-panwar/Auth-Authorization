@@ -1,0 +1,13 @@
+User ko profile dene se pehle ye check krna hota hai ki user hai kaun - authentication
+
+Authorized to perform some tasks which are only allowed to be executed by the admin .
+Kin cheezon ko karne ke liye permit hai aapke paas or kin cheezon ko karne ke liye nahi - authorization .
+
+
+Server har baar bhool jata hai ki aap kon ho , ab wo kyunki bhul jata hai aap kaun ho to har baar wo har kaam ke liye aapse puchega aap kaun ho ....
+
+CONCEPT ---->
+sabse pehle humein kuch cheezein seekhni hai alag alag ....
+(i) cookie kaise set karte hein.
+(ii) bcrypt kaise use karte hein for password encryption and decryption.
+(iii) jwt kya hai and jwt mein data kaise store kare and bahar nikaalein.
